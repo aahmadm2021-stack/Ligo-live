@@ -1,0 +1,8 @@
+{
+  "name": "Ligo Live",
+  "description": "Social voice and video party rooms, live gifting, clubs, moments, mini-games, and real-time community chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

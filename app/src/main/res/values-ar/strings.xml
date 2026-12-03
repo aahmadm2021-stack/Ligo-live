@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ligo Live</string>
+    <string name="tagline">غرف صوتية، لحظات مباشرة وتواصل حقيقي</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">مباشر</string>
+    <string name="nav_moments">اللحظات</string>
+    <string name="nav_messages">الرسائل</string>
+    <string name="nav_me">حسابي</string>
+
+    <!-- Auth / Onboarding -->
+    <string name="login_welcome">مرحباً بك في Ligo Live</string>
+    <string name="login_subtitle">انضم إلى غرف الدردشة الصوتية والألعاب والنوادي التفاعلية</string>
+    <string name="login_tab_otp">تسجيل برمز التحقق</string>
+    <string name="login_tab_password">تسجيل بكلمة المرور</string>
+    <string name="login_phone_hint">رقم الهاتف أو معرّف Ligo</string>
+    <string name="login_password_hint">كلمة المرور</string>
+    <string name="login_otp_hint">رمز من 6 أرقام</string>
+    <string name="login_send_code">إرسال الرمز</string>
+    <string name="login_code_sent">تم إرسال رمز تجريبي: 123456</string>
+    <string name="login_country_code">الدولة</string>
+    <string name="login_sign_in">تسجيل الدخول</string>
+    <string name="login_quick_guest">الدخول كضيف</string>
+    <string name="login_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="login_reset_success">تم تحديث كلمة المرور بنجاح</string>
+    <string name="complete_profile_title">أكمل ملفك الشخصي</string>
+    <string name="complete_profile_nickname">الاسم المستعار</string>
+    <string name="complete_profile_bio">نبذة قصيرة</string>
+    <string name="complete_profile_save">دخول إلى Ligo Live</string>
+
+    <!-- Home / Live Discovery -->
+    <string name="home_search_hint">ابحث عن غرفة أو مضيف أو ID</string>
+    <string name="home_rankings">التصنيفات</string>
+    <string name="home_quick_game">ألعاب</string>
+    <string name="home_events">الفعاليات</string>
+    <string name="home_broadcasts">البوق</string>
+    <string name="home_go_live">بث مباشر</string>
+    <string name="home_featured_title">أشهر غرف الحفلات</string>
+    <string name="home_live_rooms">الغرف المباشرة</string>
+    <string name="home_create_room_title">إنشاء غرفة جديدة</string>
+    <string name="home_room_title_hint">عنوان الغرفة</string>
+    <string name="home_room_topic_hint">رسالة الترحيب أو الموضوع</string>
+    <string name="home_room_password_hint">رمز قفل اختياري (4 أرقام)</string>
+    <string name="home_start_room">بدء الغرفة</string>
+    <string name="cat_all">الكل</string>
+    <string name="cat_party">حفلة</string>
+    <string name="cat_ktv">كاريوكي</string>
+    <string name="cat_birthday">عيد ميلاد</string>
+    <string name="cat_wedding">زفاف</string>
+    <string name="cat_dating">تعارف</string>
+    <string name="cat_games">ألعاب</string>
+    <string name="enter_room_pin">أدخل رمز الغرفة</string>
+    <string name="unlock_room">فتح والانضمام</string>
+    <string name="invalid_pin">رمز الغرفة غير صحيح</string>
+
+    <!-- Live Room -->
+    <string name="room_follow">متابعة</string>
+    <string name="room_following">متابع</string>
+    <string name="room_online_count">%1$d متصل</string>
+    <string name="room_pk_label">تحدي PK</string>
+    <string name="room_chat_hint">اكتب رسالة لطيفة…</string>
+    <string name="room_send">إرسال</string>
+    <string name="room_take_mic">صعود المايك</string>
+    <string name="room_leave_mic">نزول المايك</string>
+    <string name="room_seat_locked">مغلق</string>
+    <string name="room_mute_mic">كتم</string>
+    <string name="room_unmute_mic">تحدث</string>
+    <string name="room_gifts">هدايا</string>
+    <string name="room_games">ألعاب</string>
+    <string name="room_music">موسيقى</string>
+    <string name="room_settings">إعدادات الغرفة</string>
+    <string name="room_lucky_bag">حقيبة الحظ</string>
+    <string name="room_minimize">تصغير الغرفة</string>
+    <string name="room_leave">مغادرة</string>
+    <string name="room_audience_queue">المتواجدون والطابور</string>
+    <string name="room_tab_contribution">المساهمة</string>
+    <string name="room_tab_mic_queue">طابور المايك</string>
+    <string name="room_tab_watch_party">مشاهدة جماعية</string>
+    <string name="room_apply_mic_queue">طلب الصعود للمايك</string>
+    <string name="room_cancel_mic_queue">مغادرة الطابور</string>
+    <string name="room_wish_gift">هدف هدية الأمنية</string>
+    <string name="room_ascend_throne">اعتلاء العرش (500 🪙)</string>
+    <string name="room_session_summary">ملخص جلسة الغرفة</string>
+    <string name="room_mic_permission_needed">مطلوب إذن الميكروفون للتحدث المباشر.</string>
+    <string name="room_send_gift">إرسال هدية</string>
+    <string name="room_insufficient_coins">رصيد العملات غير كافٍ! اشحن من المحفظة.</string>
+    <string name="room_drop_lucky_bag">رمي حقيبة حظ (100 عملة)</string>
+    <string name="room_claim_lucky_bag">استلام حقيبة الحظ</string>
+    <string name="room_plant_bean">زراعة الفاصوليا (50 عملة)</string>
+    <string name="room_blind_box">صندوق الحظ (120 عملة)</string>
+    <string name="room_crystal_game">تحطيم الكريستال (80 عملة)</string>
+    <string name="room_ludo_game">لعبة لودو</string>
+
+    <!-- Moments & Clubs -->
+    <string name="moments_square">الساحة</string>
+    <string name="moments_following">المتابَعون</string>
+    <string name="moments_clubs">النوادي</string>
+    <string name="moments_create">نشر لحظة</string>
+    <string name="moments_post_hint">شارك لحظة أو أغنية أو خاطرة…</string>
+    <string name="moments_pick_photo">إضافة صورة</string>
+    <string name="moments_doodle">إضافة رسم</string>
+    <string name="moments_publish">نشر</string>
+    <string name="moments_comments">التعليقات (%1$d)</string>
+    <string name="moments_add_comment">أضف تعليقاً…</string>
+    <string name="clubs_create">إنشاء نادي</string>
+    <string name="clubs_join">انضمام للنادي</string>
+    <string name="clubs_joined">منضم</string>
+    <string name="clubs_members">%1$d عضو</string>
+
+    <!-- Messages & Family -->
+    <string name="msg_chats">المحادثات</string>
+    <string name="msg_friends">الأصدقاء</string>
+    <string name="msg_family">العائلة</string>
+    <string name="msg_type_hint">رسالة…</string>
+    <string name="family_create">إنشاء عائلة</string>
+    <string name="family_join">انضمام للعائلة</string>
+    <string name="family_joined">عضو</string>
+    <string name="family_level">مستوى العائلة %1$d</string>
+
+    <!-- Profile, Wallet, Store, Rankings, Settings -->
+    <string name="me_edit_profile">تعديل الملف</string>
+    <string name="me_daily_tasks">تسجيل الحضور والمهام اليومية</string>
+    <string name="me_wallet">المحفظة</string>
+    <string name="me_vip_hall">قاعة النبلاء و VIP</string>
+    <string name="me_store">متجر النبلاء</string>
+    <string name="me_backpack">حقيبتي</string>
+    <string name="me_celebrity_studio">استوديو هدايا المشاهير</string>
+    <string name="me_welfare_letters">رسائل المكافآت</string>
+    <string name="me_invite_friends">دعوة الأصدقاء والتقسيمات</string>
+    <string name="me_medals">جدار الأوسمة</string>
+    <string name="me_cp_space">مساحة CP</string>
+    <string name="me_history_assets">سجل المشاهدة، الوكلاء والموارد</string>
+    <string name="me_settings">الإعدادات</string>
+    <string name="wallet_coins">العملات الذهبية</string>
+    <string name="wallet_diamonds">الماس</string>
+    <string name="wallet_recharge_title">شحن العملات</string>
+    <string name="wallet_billing_note">وضع المحفظة المحلي مفعّل (يتطلب ربط Google Play Billing للشراء الفعلي)</string>
+    <string name="wallet_bills">سجل المعاملات</string>
+    <string name="store_buy">شراء</string>
+    <string name="store_equip">تجهيز</string>
+    <string name="store_equipped">مُجهّز</string>
+    <string name="store_try_out">معاينة</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_dark_mode">الوضع الليلي للمسرح</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_feedback">إرسال ملاحظات</string>
+    <string name="settings_netcheck">فحص الشبكة</string>
+    <string name="settings_about">حول Ligo Live</string>
+    <string name="settings_logout">تسجيل الخروج</string>
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_close">إغلاق</string>
+    <string name="common_back">رجوع</string>
+</resources>
